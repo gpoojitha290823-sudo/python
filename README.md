@@ -82,6 +82,8 @@ I'm always happy to learn, explore new ideas, and connect with fellow tech enthu
 | 30 | break statements | ✅ Completed |
 | 31 | continue statements | ✅ Completed |
 | 32 | functions | ✅ Completed |
+| 33 | scope | ✅ Completed |
+
 🚀 Consistently learning and improving my python skills!
 
 
