@@ -9,7 +9,7 @@ print(result)
 #rst = greet_1 +   + greet_2 
 #print(rst)#Error
 
-#Rpeating strings
+#Repeating strings
 spell = "heyy"
 repeated_sound = spell*5
 print(repeated_sound)
