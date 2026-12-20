@@ -54,48 +54,42 @@ I'm always happy to learn, explore new ideas, and connect with fellow tech enthu
 
 | S.No | Topic Learned | Status |
 |---|---|---|
-| 1 | Variables and Identifiers | [ ] |
-| 2 | Data Types | [ ] |
-| 3 | Arithmetic Operators | [ ] |
-| 4 | Strings | [ ] |
-| 5 | String Indexing and Slicing | [ ] |
-| 6 | String Methods | [ ] |
-| 7 | String Concatenation | [ ] |
-| 8 | F-Strings | [ ] |
-| 9 | Workshop-1 | [ ] |
-| 10 | Comparison Operators | [ ] |
-| 11 | Logical Operators (and) | [ ] |
-| 12 | Logical Operators (or) | [ ] |
-| 13 | Logical Operators (not) | [ ] |
-| 14 | Membership Operators | [ ] |
-| 15 | Identity Operators | [ ] |
-| 16 | Bitwise Operators (&) | [ ] |
-| 17 | Bitwise Operators (AND) | [ ] |
-| 18 | Bitwise Operators (~) | [ ] |
-| 19 | Bitwise Shift Operators (<<, >>) | [ ] |
-| 20 | Conditional Statements | [ ] |
-| 21 | if Statements | [ ] |
-| 22 | if-else Statements | [ ] |
-| 23 | if-elif-else Statements | [ ] |
-| 24 | Nested if-else Statements | [ ] |
-| 25 | Shorthand if-else Statements | [ ] |
-| 26 | match-case Statements | [ ] |
-| 27 | for Loops | [ ] |
-| 28 | while Loops | [ ] |
-| 29 | range() Function | [ ] |
-| 30 | break Statements | [ ] |
-| 31 | continue Statements | [ ] |
-| 32 | Functions | [ ] |
-| 33 | Scope (Local and Global) | [ ] |
+- [x] Variables and Identifiers 
+- [x] Data Types
+- [x] Arithmetic Operators 
+- [x] Strings 
+- [x] String Indexing and Slicing 
+- [x] String Methods
+- [x] String Concatenation 
+- [x] F-Strings 
+- [x] Comparison Operator
+- [x] Logical Operator (and) 
+- [x] Logical Operator (or) 
+- [x] Logical Operator (not)
+- [x] Membership Operator
+- [x] Identity Operator
+- [x] Bitwise Operator (&) 
+- [x] Bitwise Operator (AND) 
+- [x] Bitwise Operator (~)
+- [x] Bitwise Shift Operator (<<, >>)
+- [x] Conditional Statements 
+- [x] if Statements 
+- [x] if-else Statements 
+- [x] if-elif-else Statements 
+- [x] Nested if-else Statements 
+- [x] Shorthand if-else Statements 
+- [x] match-case Statements 
+- [x] for Loops 
+- [x] while Loops 
+- [x] range() Function 
+- [x] break Statements 
+- [x] continue Statements 
+- [x] Functions
+- [x] Scope (Local and Global)
 
 ---
 
 🚀 Consistently learning and improving my Python skills!
 
----
-
-🚀 Consistently learning and improving my Python skills!
-
-🚀 Consistently learning and improving my python skills!
 
 
