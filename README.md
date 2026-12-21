@@ -52,7 +52,7 @@ I'm always happy to learn, explore new ideas, and connect with fellow tech enthu
 
 ## 📚 Topics to Learn
 
-| S.No | Topic Learned | Status |
+| S.No | Topic Learned 
 |---|---|---|
 - [x] Variables and Identifiers 
 - [x] Data Types
